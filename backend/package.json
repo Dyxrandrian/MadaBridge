@@ -4,7 +4,7 @@
   "description": "MadaBridge",
   "license": "ISC",
   "author": "Dylan Randrianarivony",
-  "type": "commonjs",
+  "type": "module",
   "main": "server.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
